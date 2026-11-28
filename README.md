@@ -3,7 +3,7 @@
 Göktürk (Orkhon) alfabesini [FUTO Keyboard](https://keyboard.futo.org/) için
 hazırlanmış bir YAML klavye yerleşimi olarak canlı tutan depo: 40 Orkhon harfi
 (U+10C00–U+10C48) + kitabe noktalaması (`⁚` U+205A, `⸰` U+2E30) — **Türkçe
-F klavye** parmak hafızasıyla dizilmiş 3 satır.
+F klavye** mantığıyla (ses sıklığı + ünlü yerleşimi) dizilmiş 3 satır.
 
 Shift yok (Orkhon alfabesinde harf durumu yok); kalın/ince sessiz ikilileri
 tek tuşta: basınca kalın, uzun basınca ince. Kelime ayırıcı `⁚` nokta
@@ -13,8 +13,9 @@ tuşunda ve space uzun basmasında; başlık işareti `⸰` virgül tuşunda.
 
 ## Neden F klavye?
 
-Her Orkhon sesi, tarihsel ya da frekans karşılığı olan Türkçe F tuşuna oturur:
-F'deki parmak hafızası doğrudan taşınır. Ünlüler F'deki ünlü evlerinde
+Yerleşim F klavyenin **mantığını** taşır, tuş konumlarını değil: Orkhon'un 40
+harfi 29 tuşluk F kutusuna birebir sığmadığı için sesler F'teki gibi sıklığa
+göre dizildi. Ünlüler F'teki ünlü evlerinin mantığında
 (`e/ı/o/u`), en sık sesler ana satırda; `f` tuşu Göktürk `P`'ye tarihsel
 karşılığıyla oturur.
 
